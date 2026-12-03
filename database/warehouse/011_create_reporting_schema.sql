@@ -44,6 +44,23 @@ SELECT
 	is_weekend
 FROM dw.dim_date;
 
+CREATE OR REPLACE VIEW reporting.dim_instrument AS
+SELECT
+    instrument_key,
+    instrument_id,
+    ticker,
+    instrument_name,
+    instrument_type,
+    sector,
+    exchange,
+    currency,
+    is_active,
+    instrument_created_at,
+    effective_from,
+    effective_to,
+    is_current
+FROM dw.dim_instrument;
+
 CREATE OR REPLACE VIEW reporting.fact_trades AS
 SELECT
     fact_trade_key,

@@ -22,3 +22,5 @@ docs/learning_journal.md
 /data/trades.csv
 /data/test_data/trades.csv
 /data/test_data/trades_large.csv
+
+.venv/

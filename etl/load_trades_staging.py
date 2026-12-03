@@ -2,8 +2,9 @@ import psycopg2
 import logging
 from config import DB_CONFIG
 from time import perf_counter
+from pathlib import Path
 
-csv_file = r"E:\_PC\Documents\TRADING-DATA-PLATFORM\data\trades.csv"
+csv_file = str(Path(__file__).resolve().parents[1] / "data" / "trades.csv")
 logging.basicConfig(
     level=logging.INFO,
     format="%(levelname)s: %(message)s"

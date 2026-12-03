@@ -1,6 +1,6 @@
 CREATE TABLE dw.dim_account (
     account_key	INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    account_id	INTEGER NOT NULL
+    account_id	INTEGER NOT NULL,
     customer_id INTEGER NOT NULL,
     account_no	VARCHAR(30) NOT NULL,
     account_type	VARCHAR(30) NOT NULL,

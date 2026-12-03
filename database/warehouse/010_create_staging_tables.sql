@@ -36,7 +36,7 @@ CREATE TABLE staging.instruments (
     is_active BOOLEAN,
     warehouse_run_id BIGINT NOT NULL,
     extracted_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    created_at TIMESTAMP,
+    created_at TIMESTAMP
 
 );
 
