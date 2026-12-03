@@ -1,0 +1,4 @@
+account_no,instrument,trade_type,quantity,price,trade_timestamp,load_id
+GS-ACC-001,IBM,1,10,abc,2026-06-29 10:05:00,1002
+GS-ACC-001,ORCL,BUY,10,100.00,not-a-date,1002
+GS-ACC-001,SAP,BUY,ten,100.00,2026-06-29 10:07:00,1002

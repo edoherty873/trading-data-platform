@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables / secrets
+.env
+
+#progress
+progress.md
+
+# VS Code local settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal learning and interview notes
+toolbox/
+docs/learning_journal.md
