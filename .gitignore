@@ -18,3 +18,7 @@ Thumbs.db
 # Personal learning and interview notes
 toolbox/
 docs/learning_journal.md
+# Generated trade datasets
+/data/trades.csv
+/data/test_data/trades.csv
+/data/test_data/trades_large.csv
